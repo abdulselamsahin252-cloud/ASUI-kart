@@ -53,12 +53,12 @@ jobs:
       - name: Install Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '9.3.1'
+          gradle-version: '8.9'
 
       # 6. Gradle Wrapper oluştur
       - name: Generate Gradle Wrapper
         run: |
-          gradle wrapper --gradle-version 9.3.1
+          gradle wrapper --gradle-version 8.9
           chmod +x gradlew
 
       # 7. Eksik Debug Keystore dosyasını oluştur
